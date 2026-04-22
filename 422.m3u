@@ -1,0 +1,409 @@
+#EXTM3U
+#EXTINF:0 type="stream" channelId="125", Первый канал HD
+https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=lmXcLXuG86134J5a9fUHtQ&e=2068506931&scheme=https
+#EXTINF:0 type="stream" channelId="2", Россия 1
+https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia1-hd/index.m3u8
+#EXTINF:0 type="stream" channelId="498", НТВ HD
+https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=E5FB6LF5iVXO3ikWKlv1NA&e=2068506931&scheme=https
+#EXTINF:0 type="stream" channelId="4", Матч ТВ HD
+https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=dmUCxHrffLTIK5v-vKhGXQ&e=2068506970&scheme=https
+#EXTINF:0 type="stream" channelId="7", Пятый канал
+http://stream-tv.ew21.ru/005/video.m3u8?hash=TN66TE4YB
+#EXTINF:0 type="stream" channelId="17", ЗВЕЗДА
+https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=hXjqQZCnC74PCA0_2_CX-A&e=2066519791&scheme=https
+#EXTINF:0 type="stream" channelId="5", РОССИЯ К
+http://stream-tv.ew21.ru/006/video.m3u8?hash=TN66TE4YB
+#EXTINF:0 type="stream" channelId="10", РОССИЯ 24
+https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/index.m3u8
+#EXTINF:0 type="stream" channelId="784", ОТР SD
+https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=i9-CS7XwJ2d3q51PMplIOA&e=2066519836&scheme=https
+#EXTINF:0 type="stream" channelId="13", ТВЦ
+https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/12ed865707c77a12eeecfa3177775684--tvc-res--vd9221_480p_2--tracks-v1a1--mono.m3u8
+#EXTINF:0 type="stream" channelId="11", РЕН ТВ
+http://stream-tv.ew21.ru/011/video.m3u8?hash=TN66TE4YB
+#EXTINF:0 type="stream" channelId="244", Спас
+https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=Dh7uOoGZBCslhSfLLkxvAg&e=2068506963&scheme=https
+#EXTINF:0 type="stream" channelId="35", Союз
+http://193.25.8.59:8000/soyuz
+#EXTINF:0 type="stream" channelId="12", СТС
+http://mfe02.cliptv.az/dash/STS_SDshl247h.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="26", Пятница HD
+https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=_yz_YDE4Btiqou_OQdtUaQ&e=2068506932&scheme=https
+#EXTINF:0 type="stream" channelId="8", ТВ3 HD
+https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=riJeRs_4YONNBUd3HTYJXg&e=2068506933&scheme=https
+#EXTINF:0 type="stream" channelId="3630", ТНТ HD
+https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=LTSrgtYBpE8r2aujUZ81LA&e=2068506931&scheme=https
+#EXTINF:0 type="stream" channelId="77", ТНТ4 HD
+https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=gSfZr_b1wBE3aUNAD0mlXA&e=2068506932&scheme=https
+#EXTINF:0 type="stream" channelId="138", МИР HD
+https://bl.rutube.ru/livestream/afef67d151b5a607dee1ef0aa299a52c/index.m3u8?s=mDyveoQbng2S0kuPX84FbQ&e=2066519809&scheme=https
+#EXTINF:0 type="stream" channelId="589", МИР 24 HD
+https://bl.rutube.ru/livestream/43269ba8fb179e298b1e497f557e8d2d/index.m3u8?s=lswkUz3NQQHnD-a8WTcTEw&e=2066519806&scheme=https
+#EXTINF:0 type="stream" channelId="9", РБК
+https://bl.rutube.ru/livestream/75957f55ed1e9b4e0ec00f8dd9594fcc/index.m3u8?s=6W3R7vjqZB_uElpvlhfU3A&e=2066519784&scheme=https
+#EXTINF:0 type="stream" channelId="3978", RT Докᴴᴰ
+https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+#EXTINF:0 type="stream" channelId="2707", Звезда Плюсᴴᴰ
+http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
+#EXTINF:0 type="stream" channelId="3922", Победа
+http://188.225.31.197/bpk-tv/000004534/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1", Патриот
+http://catchup.videoline.ru/asvtv/index.m3u8
+#EXTINF:0 type="stream" channelId="2" shift="2", Россия 1 +2
+https://vgtrkregion-reg.cdnvideo.ru/vgtrk/2/russia1-hd/index.m3u8
+#EXTINF:0 type="stream" channelId="2" shift="4", Россия 1 +4
+https://vgtrkregion-reg.cdnvideo.ru/vgtrk/4/russia1-hd/index.m3u8
+#EXTINF:0 type="stream" channelId="6" shift="2", НТВ +2
+https://cdn.ntv.ru/ntv2/playlist.m3u8
+#EXTINF:0 type="stream" channelId="6" shift="4", НТВ +4
+https://cdn.ntv.ru/ntv4/playlist.m3u8
+#EXTINF:0 type="stream" channelId="3865", НТВ Хит
+https://cdn.ntv.ru/th_hit/playlist.m3u8
+#EXTINF:0 type="stream" channelId="3161", НТВ-Стиль
+https://cdn.ntv.ru/th_style/playlist.m3u8
+#EXTINF:0 type="stream" channelId="3160", НТВ Сериал
+https://cdn.ntv.ru/th_serial/playlist.m3u8
+#EXTINF:0 type="stream" channelId="409", Кинохит
+http://158.101.222.193:88/georgia_play.php?id=kinohit
+#EXTINF:0 type="stream" channelId="270", Киномикс
+http://158.101.222.193:88/georgia_play.php?id=kinomiks
+#EXTINF:0 type="stream" channelId="169", Мужское Кино
+http://158.101.222.193:88/georgia_play.php?id=interesnoetv
+#EXTINF:0 type="stream" channelId="410", Кинопремьера SD
+http://158.101.222.193:88/georgia_play.php?id=kinopremyerahd
+#EXTINF:0 type="stream" channelId="194", Кинокомедия
+http://158.101.222.193:88/georgia_play.php?id=kinokomediya
+#EXTINF:0 type="stream" channelId="413", Киносвидание
+http://158.101.222.193:88/georgia_play.php?id=kinosvidanie
+#EXTINF:0 type="stream" channelId="568", Киносемья
+http://158.101.222.193:88/georgia_play.php?id=kinosemya
+#EXTINF:0 type="stream" channelId="195", Киносерия
+http://158.101.222.193:88/georgia_play.php?id=kinoseria
+#EXTINF:0 type="stream" channelId="315", Наше Новое Кино
+http://158.101.222.193:88/georgia_play.php?id=nashanovoekino
+#EXTINF:0 type="stream" channelId="316", Родное Кино
+http://185.161.224.211/dash/Rodnoe_Kino_SDqw45yu.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="1859", Киноужас
+http://158.101.222.193:88/georgia_play.php?id=kinoujas
+#EXTINF:0 type="stream" channelId="168", Индийское Кино
+http://158.101.222.193:88/georgia_play.php?id=indiyskoekino
+#EXTINF:0 type="stream" channelId="66", viju TV1000
+http://188.225.31.197/bpk-tv/000003747/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="214", viju TV1000 action
+http://188.225.31.197/bpk-tv/000003910/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="65", viju TV1000 Русское
+http://158.101.222.193:88/georgia_play.php?id=tv1000rukino
+#EXTINF:0 type="stream" channelId="607", viju+ Comedy
+http://188.225.31.197/bpk-tv/000000870/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="606", viju+ Megahit
+http://188.225.31.197/bpk-tv/000000869/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="605", viju+ Premiere HD
+http://188.225.31.197/bpk-tv/000000868/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="3894", viju+ Serial SD
+http://188.225.31.197/bpk-tv/000004375/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="189", Русский Иллюзион
+http://188.225.31.197/bpk-tv/000004207/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="190", Иллюзион+
+http://158.101.222.193:88/georgia_play.php?id=illuzionplus
+#EXTINF:0 type="stream" channelId="342", КИНО ТВ
+http://185.46.16.239:8000/Kino_TV
+#EXTINF:0 type="stream" channelId="181", Cinema
+http://mfe01.cliptv.az/dash/Cinema_SDjhjhjh56.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="162", Т24
+http://188.225.31.197/bpk-tv/000000008/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="68", Дом кино
+http://188.225.31.197/bpk-tv/000000050/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="2657", Дом кино Premium HD
+http://188.225.31.197/bpk-tv/000002943/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="4908", Мосфильм.Золотая коллекция
+http://188.225.31.197/bpk-tv/000006365/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="1779", КРАСНАЯ ЛИНИЯ
+http://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8
+#EXTINF:0 type="stream" channelId="79", ЕВРОКИНО
+http://188.225.31.197/bpk-tv/000000152/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="312", Мир Сериала
+http://188.225.31.197/bpk-tv/000000319/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="3919", HOLLYWOOD
+http://188.225.31.197/bpk-tv/000000031/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="5173", .black
+http://mfe01.cliptv.az/dash/Sony_Turbo_SD_PIVqhor567.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="5172", .red
+http://158.101.222.193:88/georgia_play.php?id=red
+#EXTINF:0 type="stream" channelId="5171", .sci-fi
+http://mfe01.cliptv.az/dash/Sony_Sci_Fi_SDifz36n.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="913", Amedia 1
+http://188.225.31.197/bpk-tv/000000710/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="914", Amedia 2
+http://188.225.31.197/bpk-tv/000000351/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="1932", Amedia HiT HD
+http://188.225.31.197/bpk-tv/000001662/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="915", Amedia Premiumᴴᴰ
+http://188.225.31.197/bpk-tv/000000709/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="176", Время
+http://188.225.31.197/bpk-tv/000000205/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="164", National Geographic Wild
+http://188.225.31.197/bpk-tv/000004474/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="56", National Geographic
+http://188.225.31.197/bpk-tv/000000034/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="57", Discovery
+http://188.225.31.197/bpk-tv/000001496/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="308", Travel+Adventure
+https://a3569457567-s70378.cdn.ngenix.net/travel_and_adventure/2/index.m3u8
+#EXTINF:0 type="stream" channelId="50", Animal Planet
+http://188.225.31.197/bpk-tv/000000216/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="5216", Big Planet
+http://188.225.31.197/bpk-tv/000008052/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="172", viju Nature
+http://158.101.222.193:88/georgia_play.php?id=viasatnat
+#EXTINF:0 type="stream" channelId="165", viju Explore
+http://158.101.222.193:88/georgia_play.php?id=viasatexp
+#EXTINF:0 type="stream" channelId="166", viju History
+http://185.161.224.211/dash/Viasat_History_SD78905ty.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="1494", RTG HD
+https://a3569457567-s70378.cdn.ngenix.net/rtg_hd/1/index.m3u8
+#EXTINF:0 type="stream" channelId="-1", Неизвестная Россия
+https://cdn.ntv.ru/unknown_russia/playlist.m3u8
+#EXTINF:0 type="stream" channelId="75", Кухня
+http://185.161.224.211/dash/Kuxnya_TV_SDlao150.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="598", Еда Премиум Int.
+http://188.225.31.197/bpk-tv/000000588/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="1455", History
+https://a3569457567-s70378.cdn.ngenix.net/history/1/index.m3u8
+#EXTINF:0 type="stream" channelId="1202", H2
+https://a3569457567-s70378.cdn.ngenix.net/history_2/1/index.m3u8
+#EXTINF:0 type="stream" channelId="3295", Поехали!
+http://188.225.31.197/bpk-tv/000002991/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="53", Моя планета HD
+http://188.225.31.197/bpk-tv/000001049/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="887", История
+http://185.46.16.239:8000/Istoriya
+#EXTINF:0 type="stream" channelId="52", 365 Дней
+http://mfe01.cliptv.az/dash/Hollywood_SDkhg357.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="391", Galaxy
+http://188.225.31.197/bpk-tv/000000332/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="3709", Диалоги о Рыбалке
+http://188.225.31.197/bpk-tv/000003174/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="72", Рыбалка и охота
+http://188.225.31.197/bpk-tv/000002510/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="325", Загородная жизнь HD
+http://188.225.31.197/bpk-tv/000000289/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="247", Здоровое ТВ
+http://188.225.31.197/bpk-tv/000000057/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="162", 24 техно
+http://158.101.222.193:88/georgia_play.php?id=24techno
+#EXTINF:0 type="stream" channelId="223", Оружие
+http://188.225.31.197/bpk-tv/000000308/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="3705", Точка отрыва
+http://188.225.31.197/bpk-tv/000003208/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="40", Cartoon Network
+http://188.225.31.197/bpk-tv/000000015/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="1305", Cartoonito
+http://188.225.31.197/bpk-tv/000000160/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="41", Nickelodeon
+http://188.225.31.197/bpk-tv/000000499/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="2711", Nicktoons
+http://188.225.31.197/bpk-tv/000004365/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="39", Детский мир
+http://188.225.31.197/bpk-tv/000000049/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="1722", Мульт
+http://188.225.31.197/bpk-tv/000001207/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="186", Мультиландия
+http://188.225.31.197/bpk-tv/000000203/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="646", Бобер
+http://188.225.31.197/bpk-tv/000001478/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="5191", Лёва
+http://188.225.31.197/bpk-tv/000008003/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1", Лапки LIVE
+http://188.225.31.197/bpk-tv/000008551/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="184", Радость моя
+https://bl.rutube.ru/livestream/9ad2099eed71b4a0e577292c3bfd0708/index.m3u8?s=lE7wPedcOtB3eTxSgVTXjg&e=2068506964&scheme=https
+#EXTINF:0 type="stream" channelId="-1", ЕРАЛАШ
+https://rpn3.bozztv.com/dvrfl07/ushba10/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="-1", Чип и Дейлᴴᴰ
+http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
+#EXTINF:0 type="stream" channelId="-1", CHD TVᴴᴰ
+http://194.26.229.213/souzmultfilm/index.m3u8
+#EXTINF:0 type="stream" channelId="155", viju+ Sport
+http://188.225.31.197/bpk-tv/000000135/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="225", Eurosport 1 HD
+http://188.225.31.197/bpk-tv/000002478/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="933", Eurosport 2 HD
+http://188.225.31.197/bpk-tv/000002479/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="4848", Setanta Sports 1 HD
+http://188.225.31.197/bpk-tv/000004498/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="4849", Setanta Sports 2 HD
+http://188.225.31.197/bpk-tv/000004499/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="789", Trace Sport Stars HD
+http://188.225.31.197/bpk-tv/000001122/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1", VEVO Retro Rockᴴᴰ
+https://d2hdqrshyzxswl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-neu8sqvbxozkb/Vevo_Retro_Rock.m3u8
+#EXTINF:0 type="stream" channelId="2786", XITE Rock x Metalᴴᴰ
+https://d198ro05q94rc4.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c5xdq9qwilrd2/XITE_Rock_On.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=1YNY&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=USBB2300004KV
+#EXTINF:0 type="stream" channelId="984", VIVA Russiaᴴᴰ
+https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=xq7ifwxf9G6XOiYtV2eOdQ&e=2069025350&scheme=https
+#EXTINF:0 type="stream" channelId="-1", Clubbing TVᴴᴰ
+https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8
+#EXTINF:0 type="stream" channelId="-1", Dance TVᴴᴰ
+https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
+#EXTINF:0 type="stream" channelId="-1", Dance TV DeepHouseDistrict SD
+https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
+#EXTINF:0 type="stream" channelId="-1", Energy TV DJᴴᴰ
+https://59ec5453559f0.streamlock.net/energytvDJ/smil:VIVALIVETV/chunklist_w850439264_b1896000.m3u8
+#EXTINF:0 type="stream" channelId="-1", Deluxe Dance
+https://bl.rutube.ru/livestream/47fdffd6ab82bbab0a19039d7018839f/index.m3u8?s=2PdeoSAQvLnsFmTNOFmlMA&e=2065265095&scheme=https
+#EXTINF:0 type="stream" channelId="25", Bridge
+http://45.145.32.13:20440/bridge_tv/index.m3u8?token=test
+#EXTINF:0 type="stream" channelId="536", Bridge Hits
+http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
+#EXTINF:0 type="stream" channelId="5180", Bridge Шлягер
+http://193.25.8.59:8000/mtv
+#EXTINF:0 type="stream" channelId="-1", viju+Nature
+https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="172", Viasat Nature
+http://158.101.222.193:88/georgia_play.php?id=viasatnat
+#EXTINF:0 type="stream" channelId="-1", viju+Explore
+https://stream8.cinerama.uz/1045/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="165", Viasat explore
+http://158.101.222.193:88/georgia_play.php?id=viasatexp
+#EXTINF:0 type="stream" channelId="-1", viju+History
+https://stream8.cinerama.uz/1046/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="166", Viasat History
+http://158.101.222.193:88/georgia_play.php?id=viasathist
+#EXTINF:0 type="stream" channelId="-1", viju TV1000
+http://188.225.31.197/bpk-tv/000003747/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="66", TV1000
+https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="66", TV1000
+http://45.145.32.13:20440/tv1000/index.m3u8?token=test
+#EXTINF:0 type="stream" channelId="-1", viju TV1000 action
+http://188.225.31.197/bpk-tv/000003910/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="214", TV1000 ACTION HD
+https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="-1", viju TV1000 action
+http://80.77.52.3/streams/media/tv1000action_720x576/index.m3u8
+#EXTINF:0 type="stream" channelId="-1", viju+ Comedy
+http://188.225.31.197/bpk-tv/000000870/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1", Viju_Comedy HD
+http://87.246.54.249:8080/Viju_Comedy/index.m3u8
+#EXTINF:0 type="stream" channelId="-1", viju+Megahit
+https://a3569457567-s70378.cdn.ngenix.net/vip_megahit/2/index.m3u8
+#EXTINF:0 type="stream" channelId="-1", viju+ Megahit
+http://188.225.31.197/bpk-tv/000000869/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1", Viju_Megahit HD
+http://87.246.54.249:8080/Viju_Megahit/index.m3u8
+#EXTINF:0 type="stream" channelId="-1", viju+Premiere
+https://a3569457567-s70378.cdn.ngenix.net/vip_premiere/2/index.m3u8
+#EXTINF:0 type="stream" channelId="-1", Viju_Premiere HD
+http://87.246.54.249:8080/Viju_Premiere/index.m3u8
+#EXTINF:0 type="stream" channelId="3894", VIP Serial
+https://a3569457567-s70378.cdn.ngenix.net/vip_serial/2/index.m3u8
+#EXTINF:0 type="stream" channelId="193", TV XXI
+https://a3569457567-s70378.cdn.ngenix.net/tv_xxi/2/index.m3u8
+#EXTINF:0 type="stream" channelId="3920", Hollywood HD
+https://a3569457567-s70378.cdn.ngenix.net/amc/2/index.m3u8
+#EXTINF:0 type="stream" channelId="913", Amedia 1
+https://a3569457567-s70378.cdn.ngenix.net/amedia_1/2/index.m3u8
+#EXTINF:0 type="stream" channelId="914", Amedia 2
+https://a3569457567-s70378.cdn.ngenix.net/amedia_2/2/index.m3u8
+#EXTINF:0 type="stream" channelId="1932", Amedia Hit
+https://a3569457567-s70378.cdn.ngenix.net/amedia_hit/2/index.m3u8
+#EXTINF:0 type="stream" channelId="915", Amedia Premium HD
+https://a3569457567-s70378.cdn.ngenix.net/amedia_premium_hd/2/index.m3u8
+#EXTINF:0 type="stream" channelId="5171", .sci-fi
+https://a3569457567-s70378.cdn.ngenix.net/sony_sci_fi/2/index.m3u8
+#EXTINF:0 type="stream" channelId="5173", .Black
+https://a3569457567-s70378.cdn.ngenix.net/sony_turbo/2/index.m3u8
+#EXTINF:0 type="stream" channelId="5173", .Black
+https://a3569457567-s70378.cdn.ngenix.net/sony_turbo/2/index.m3u8
+#EXTINF:0 type="stream" channelId="913", amedia1
+http://158.101.222.193:88/georgia_play.php?id=amedia
+#EXTINF:0 type="stream" channelId="914", amedia2
+http://158.101.222.193:88/georgia_play.php?id=amedia2
+#EXTINF:0 type="stream" channelId="1932", Amedia Hit
+http://158.101.222.193:88/georgia_play.php?id=amediahit
+#EXTINF:0 type="stream" channelId="915", Amedia Premium
+http://158.101.222.193:88/georgia_play.php?id=amediapremium
+#EXTINF:0 type="stream" channelId="5173", black
+http://158.101.222.193:88/georgia_play.php?id=black
+#EXTINF:0 type="stream" channelId="1859", КИНОУЖАС
+http://158.101.222.193:88/georgia_play.php?id=kinoujas
+#EXTINF:0 type="stream" channelId="409", КИНОХИТ
+http://158.101.222.193:88/georgia_play.php?id=kinohit
+#EXTINF:0 type="stream" channelId="194", КИНОКОМЕДИЯ
+http://158.101.222.193:88/georgia_play.php?id=kinokomediya
+#EXTINF:0 type="stream" channelId="270", Киномикс
+http://158.101.222.193:88/georgia_play.php?id=kinomiks
+#EXTINF:0 type="stream" channelId="270", Киномикс HD
+http://93.170.254.17/Kinomiks/index.m3u8
+#EXTINF:0 type="stream" channelId="568", КИНОСЕМЬЯ
+http://158.101.222.193:88/georgia_play.php?id=kinosemya
+#EXTINF:0 type="stream" channelId="195", КИНОСЕРИЯ
+http://158.101.222.193:88/georgia_play.php?id=kinoseria
+#EXTINF:0 type="stream" channelId="413", КИНОСВИДАНИЕ
+http://158.101.222.193:88/georgia_play.php?id=kinosvidanie
+#EXTINF:0 type="stream" channelId="169", Мужское Кино
+http://158.101.222.193:88/georgia_play.php?id=interesnoetv
+#EXTINF:0 type="stream" channelId="315", НАШЕ НОВОЕ КИНО
+http://185.46.16.239:8000/Nickelodeon
+#EXTINF:0 type="stream" channelId="194", Кинокомедия
+http://185.46.16.239:8000/Fox_HD
+#EXTINF:0 type="stream" channelId="270", Киномикс
+http://185.46.16.239:8000/Fox_Life_HD
+#EXTINF:0 type="stream" channelId="316", Родное кино
+http://176.118.197.101/RodnoeKino/index.m3u8
+#EXTINF:0 type="stream" channelId="194", Кинокомедия
+http://176.118.197.101/Kinokomediya/index.m3u8
+#EXTINF:0 type="stream" channelId="195", Киносерия
+http://176.118.197.101/Kinoseria/index.m3u8
+#EXTINF:0 type="stream" channelId="315", Наше Новое Кино
+https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="316", Родное Кино
+https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="409", Кинохит
+https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="195", Киносерия
+https://stream8.cinerama.uz/1235/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="568", Киносемья
+https://stream8.cinerama.uz/1234/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="413", Киносвидание
+https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="410", Кинопремьера
+https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="270", Киномикс
+https://stream8.cinerama.uz/1233/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="194", Кинокомедия
+https://stream8.cinerama.uz/1232/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="168", Индийское Кино
+https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="315", Наше новое кино
+https://a3569457567-s70378.cdn.ngenix.net/nashe_novoe_kino/1/index.m3u8
+#EXTINF:0 type="stream" channelId="1859", Киноужас
+https://a3569457567-s70378.cdn.ngenix.net/kinouzhas/1/index.m3u8
+#EXTINF:0 type="stream" channelId="195", Киносерия
+https://a3569457567-s70378.cdn.ngenix.net/mnogo_tv/1/index.m3u8
+#EXTINF:0 type="stream" channelId="413", Киносвидание
+https://a3569457567-s70378.cdn.ngenix.net/kinoklub/1/index.m3u8
+#EXTINF:0 type="stream" channelId="168", Индийское кино
+https://a3569457567-s70378.cdn.ngenix.net/india_tv/1/index.m3u8
+#EXTINF:0 type="stream" channelId="168", Индийское Кино
+http://mfe01.cliptv.az/dash/Indiyskoe_Kino_SDfdghj4.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="194", Кинокомедия
+http://mfe02.cliptv.az/dash/Kinokomediya_SDdfdf678h.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="270", Киномикс
+http://mfe02.cliptv.az/dash/Kinomix_SDvbbvbv3.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="410", Кинопремьера SD
+http://mfe02.cliptv.az/dash/Kinopremiera_HDsdhjop567.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="413", Киносвидание
+http://mfe02.cliptv.az/dash/Kinosvidaniye_SDdho39d.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="568", Киносемья
+http://mfe01.cliptv.az/dash/Kinosemya_SD_PIVhjdh8f7eg.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="409", Кинохит
+http://mfe01.cliptv.az/dash/Kinohit_SDqwecvrt672.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="169", Мужское Кино
+http://mfe02.cliptv.az/dash/Mujskoye_Kino_SDpoiu876.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="315", Наше Новое Кино
+http://mfe01.cliptv.az/dash/Nashe_Novoe_Kino_SDfgffgfgf23.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="316", Родное Кино
+http://mfe02.cliptv.az/dash/Rodnoe_Kino_SDqw45yu.ism/playlist.mpd
+#EXTINF:0 type="stream" channelId="-1", EWTN Poland
+https://cdn3.wowza.com/1/ZHdrMWt1NjlDSzFu/bzdDVG10/hls/live/playlist.m3u8
